@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Translator App</title>
+    <link rel="stylesheet" href="translator.css">
+</head>
+<body>
+
+    <h1>English → Spanish Translator</h1>
+
+    <div class="container">
+
+        <div class="translator-box">
+            <label for="wordInput">Enter a word to translate:</label>
+            <input type="text" id="wordInput" placeholder="Type an English word...">
+            <button id="translateBtn">Translate</button>
+
+            <p id="result"></p>
+        </div>
+
+        <div class="word-bank">
+            <h3>Word Bank</h3>
+            <ul id="bankList">
+                <!-- Filled by JS -->
+            </ul>
+        </div>
+
+    </div>
+
+    <script src="translator.js"></script>
+</body>
+</html>

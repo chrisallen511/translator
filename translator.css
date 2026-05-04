@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0a0a0f;
+    color: #e6e6e6;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #ff00ff;
+    margin-bottom: 30px;
+    text-shadow: 0 0 8px #ff00ff;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.translator-box, .word-bank {
+    background: #11121a;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #00e0ff;
+    box-shadow: 0 0 15px #00e0ff;
+    width: 300px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 10px;
+    width: 80%;
+    border-radius: 8px;
+    border: 2px solid #00e0ff;
+    background: #1a1b24;
+    color: #e6e6e6;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 2px solid #00e0ff;
+    background: #11121a;
+    color: #00e0ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 12px #00e0ff;
+}
+
+.word-bank ul {
+    list-style: none;
+    padding: 0;
+}
+
+.word-bank li {
+    margin: 6px 0;
+    color: #00e0ff;
+}
+
+
+/* Color coding for translation results */
+.found {
+    color: #00ff9d; /* neon green */
+    font-weight: bold;
+}
+
+.not-found {
+    color: #ff4d4d; /* neon red */
+    font-weight: bold;
+}
